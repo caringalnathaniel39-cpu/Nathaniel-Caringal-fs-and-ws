@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>File & Web Server Demo</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1f1c2c, #0f2027);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(15px);
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 0 40px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      background: linear-gradient(90deg, #00dbde, #fc00ff);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    h2 {
+      font-weight: 300;
+      color: #bbb;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      margin-top: 40px;
+    }
+
+    .section h3 {
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 16px;
+      margin: 8px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #00dbde, #fc00ff);
+      color: white;
+      font-size: 13px;
+      transition: 0.3s;
+    }
+
+    .badge:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px rgba(252,0,255,0.6);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    /* ✅ FIXED: Pantay + auto crop */
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: 0.4s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(0,255,255,0.7);
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Nathaniel Caringal</h1>
+    <h2>BSIT3-F1</h2>
+
+    <div class="section">
+      <h3>🌐 Web Server</h3>
+      <p>This website is hosted on a web server.</p>
+      <div class="badge">Vercel Hosting</div>
+    </div>
+
+    <div class="section">
+      <h3>☁️ File Server</h3>
+      <p>Images are served from Cloudinary.</p>
+
+      <div class="gallery">
+        <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/5df8af88-4626-4e9c-84bb-05ae3832f045_ts1jhy.jpg"/>
+        <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/5b84406f-a6ff-43f8-a882-ff06116a1b3c_gmvhwy.jpg"/>
+        <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/67d13417-9bf9-4aaa-8384-3b04cc9779ba_vairsi.jpg"/>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>🔗 Relationship</h3>
+      <p>
+        The web server delivers the website,<br>
+        while the file server provides media content.
+      </p>
+
+      <div class="badge">Web Server → Website</div>
+      <div class="badge">File Server → Assets</div>
+    </div>
+
+    <div class="footer">
+      🚀 Web Server & File Server Integration Demo
+    </div>
+  </div>
+
+</body>
+</html>
